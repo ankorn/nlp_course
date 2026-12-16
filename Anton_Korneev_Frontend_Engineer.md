@@ -22,7 +22,8 @@ Frontend-разработчик с опытом работы в стартапе
 ### Т-Банк · 2023–2026
 
 - Самостоятельно выпустил три продукта в микрофронтенд архитектуре личного кабинета банка, в том числе с помощью WebView в мобильном банке
-- Усовершенствовал процесс разработки, добавил WIP-лимиты, скорректировал статусы, добавил мониторинг процессных метрик
+- Устранил попадание неготовых задач в To Do: ввёл WIP-лимиты и обязательное подтверждение задачи разработчиком на этапе ревью спецификации
+- (?) Добавил дашборд мониторинга процессных метрик
 - Повысил качество наблюдаемости приложений, добавив индикаторы доступности и алёрты для микрофронтов
 - Менторил стажёра без опыта работы, подготовил к переходу на junior позицию
 - В течение года проводил алгоритмические секции интервью для разработчиков
@@ -41,10 +42,10 @@ Frontend-разработчик с опытом работы в стартапе
 ## Навыки
 
 **Разработка**
-JS · TypeScript · React · Redux · Redux Toolkit · React Query · Микрофронтенд-приложения · Zustand · WebView · HTML · CSS/SCSS · Git · Webpack · ESLint/Prettier
+JS · TypeScript · React · Redux · Redux Toolkit · React Query · Микрофронтенд-приложения · Zustand · WebView · HTML · CSS/SCSS · Git · Webpack · ESLint/Prettier · react-markdown · @huggingface/transformers
 
 **Тестирование**
-Testing Library · Playwright · Jest
+Testing Library · Playwright · Jest · Storybook
 
 **Наблюдаемость**
 Grafana · SLA · Индикаторы доступности
@@ -60,13 +61,12 @@ GitLab CI · Docker
 ## Дополнительно
 
 - **Английский:** C1
-- **Собственные проекты**: [LLM-агент](https://ankorn.github.io/arcanumchat/) с поиском по вселенной Arcanum; [мультимодальный summarizer](https://ankorn.github.io/redred/) постов Reddit, работающий в браузере
+- **Собственные проекты**:
+  - [LLM-агент](https://ankorn.github.io/arcanumchat/) — стриминг токенов через WebSocket и потоковый рендеринг Markdown на react-markdown; UI обновляется по мере генерации ответа
+  - [Мультимодальный суммаризатор](https://ankorn.github.io/redred/) постов Reddit — загрузка и локальное выполнение модели на WebGPU через @huggingface/transformers; работает в браузере без бэкенда
 
 ---
 
-TODO: reformer
 TODO: pw e2e
 TODO: microfrontends
-TODO: xyz
-TODO: webview
 TOOD: SLA SLO SLI
