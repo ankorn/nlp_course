@@ -40,7 +40,7 @@ Frontend-разработчик с опытом работы в стартапе
 ## Навыки
 
 **Разработка**
-JS · TypeScript · React · Redux Toolkit · React Query · Zustand · Webpack · Zod
+JS · TypeScript · React · Redux Toolkit · React Query · Zustand · Webpack · Zod · Module Federation 
 
 **Тестирование**
 Testing Library · Playwright · Jest · Storybook
